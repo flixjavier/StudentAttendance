@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Runtime temp files
+tmp/
+temp/
+
+# Database files (keep schema, ignore actual DB)
+db/*.db
+db/*.sqlite
+db/*.sqlite3
+
+# Optional: ignore local test artifacts
+*.csv
