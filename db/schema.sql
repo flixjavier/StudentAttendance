@@ -19,5 +19,8 @@ CREATE TABLE IS NOT EXISTS attendance (
   student_id TEXT NOT NULL,
   scanned_at TEXT NOT NULL, 
   status TEXT NOT NULL default 'present',
-  
-)
+  UNIQUE(session_id, student_id),
+  FOREIGN KEY(session_id) REFERENCES sessions(id), 
+  FOREIGN KEY(student_id) REFERENCES students (id)
+);
+
